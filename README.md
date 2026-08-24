@@ -23,7 +23,7 @@ GROUP BY s2.store_id, c2.city
 HAVING COUNT(DISTINCT c.customer_id) > 300;
 ```
 
-![Задание 1](Screenshots/HW-12-02-Task-1.png)
+![Задание 1](Screenshots/HW-12-04-Task-1.png)
 
 
 
@@ -39,7 +39,7 @@ WHERE length > (SELECT AVG(length) FROM film);
 
 ```
 
-![Задание 2](Screenshots/HW-12-02-Task-2.png)
+![Задание 2](Screenshots/HW-12-04-Task-2.png)
 
 
 
@@ -59,5 +59,5 @@ ORDER BY total_amount DESC
 LIMIT 1;
 ```
 
-![Задание 3](Screenshots/HW-12-02-Task-3.png)
+![Задание 3](Screenshots/HW-12-04-Task-3.png)
 
